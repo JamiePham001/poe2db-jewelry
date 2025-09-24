@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mens Wear</title>
+        <link rel="stylesheet" href="/css/index.css" />
+    <link rel="stylesheet" href="/css/header.css">
+</head>
+<body>
+                <!-- header -->
+    <%- include('../partials/header') %>
+    <h2><%= title %></h2>
+
+        <% if (data) {%>
+      <div class="display-container">
+      <% data.forEach(item => { %>
+        <a href="/product/<%= item.slug %>" class="card-container" >
+          <img src="<%= item.images[1] %>" alt="" class="item-image"/>
+          <div style="font-weight: bold;">$<%= item.price %></div>
+          <div ><%= item.name %></div>
+        </a>
+      <% })%>
+      </div>
+      <% }%>
+</body>
+</html>

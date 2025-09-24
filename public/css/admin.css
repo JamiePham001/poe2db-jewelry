@@ -1,0 +1,34 @@
+.display-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.card-container {
+  height: 250px;
+  width: 200px;
+  display: flex;
+  justify-content: centre;
+  flex-direction: column;
+  text-decoration: none;
+  color: black;
+  padding-bottom: 6px;
+}
+
+.item-image {
+  background-color: rgb(228, 228, 228);
+}
+
+.card {
+  border: 1px solid white;
+}
+
+.card:hover {
+  border: 1px solid black;
+}
+
+.admin-btns {
+  display: flex;
+  justify-content: space-between;
+}

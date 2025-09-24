@@ -1,0 +1,25 @@
+.display-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.card-container {
+  height: 250px;
+  width: 200px;
+  display: flex;
+  justify-content: centre;
+  flex-direction: column;
+  text-decoration: none;
+  color: black;
+  border: 1px solid white;
+}
+
+.card-container:hover {
+  border: 1px solid black;
+}
+
+.item-image {
+  background-color: rgb(228, 228, 228);
+}

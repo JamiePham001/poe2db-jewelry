@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin</title>
+      <link rel="stylesheet" href="/css/admin.css" />
+  <link rel="stylesheet" href="/css/header.css">
+  </head>
+  <body>
+        <%- include('../partials/header') %>
+
+    <h3>Admin Tools</h3>
+
+    <ul>
+      <% if (locals.errors) {%>
+              <% errors.forEach(error => {%>
+                  <li><%=error.msg %></li>
+              <% }) %>
+          <% } %>
+    </ul>
+
+    <% if (data) {%>
+      <div class="display-container">
+      <% data.forEach(item => { %>
+        <div class="card">
+            <a href="/product/<%= item.slug %>" class="card-container" >
+            <img src="<%= item.images[1] %>" alt="" class="item-image"/>
+            <div style="font-weight: bold;">$<%= item.price %></div>
+            <div ><%= item.name %></div>     
+            </a>
+
+            <div class="admin-btns">
+                <a href="/admin/edit/<%= item.slug %>">edit</a>
+                <form action="/admin/delete/<%= item.slug %>" method="post">
+                  <input type="hidden" id="adminPasswordDelete" name="adminPassword" />
+                  <button type="submit" onclick="return passwordAlert(this)">delete</button>
+                </form>
+            </div>
+        </div>
+
+      <% })%>
+      </div>
+      <% }%>
+
+      <script src="/adminSecurity.js"></script>
+  </body>
+</html>

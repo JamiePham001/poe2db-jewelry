@@ -1,0 +1,94 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid black;
+  padding: 0 20px; /* Add padding for spacing */
+}
+
+/* Add width constraints to create equal sections */
+header > a {
+  flex: 1; /* Logo takes up 1 part */
+  color: black;
+  text-decoration: none;
+}
+
+nav {
+  flex: 2; /* Navigation takes up 2 parts and is centered */
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: center; /* Center nav items */
+}
+
+nav a {
+  color: black;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Dropdown Button */
+.dropbtn {
+  border: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 100%;
+  transform: translateX(-50%);
+  background-color: #f1f1f1;
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 6px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  text-decoration: underline;
+}
+
+.primary-category {
+  font-weight: 600;
+}
+
+.right-section {
+  flex: 1; /* Right section takes up 1 part */
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: flex-end; /* Push content to the right */
+}
+
+.admin-btn {
+  padding: 6px 12px;
+  border: 1px solid black;
+  border-radius: 4px;
+  text-decoration: none;
+  color: white;
+  background-color: green;
+  font-weight: 500;
+}
