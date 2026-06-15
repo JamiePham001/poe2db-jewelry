@@ -2,14 +2,14 @@
 
 ## Project Overview
 
-A full-stack ecommerce storefront built with **Node.js and Express.js**. It provides a shopping platform for apparel and jewelry products, featuring separate catalog sections for men's and women's items, product browsing capabilities, and an admin interface for inventory management.
+A full-stack ecommerce storefront built with **Node.js and Express.js**. It provides a shopping platform for fashion and other goods like tech, featuring separate catalogue sections for men's and women's items, product browsing capabilities, and an admin interface for inventory management.
 
 ## Key Features
 
 ### 🛒 Shopping Experience
 
 - **Homepage**: Displays one unique product from each category to showcase variety
-- **Product Catalog**: Browse products organized by gender (Men/Women) and category
+- **Product Catalogue**: Browse products organised by gender (Men/Women) and category
 - **Category Organization**:
   - Men's: Clothing, Shoes
   - Women's: Clothing, Dresses, Shoes, Tops
@@ -28,7 +28,7 @@ A full-stack ecommerce storefront built with **Node.js and Express.js**. It prov
 
 - **Response Caching**: 5-minute cache on HTTP responses for improved performance
 - **Database Caching**: In-memory cache for product queries to reduce database calls
-- **Efficient Queries**: Optimized SQL queries to fetch specific product categories
+- **Efficient Queries**: Optimised SQL queries to fetch specific product categories
 
 ## Technology Stack
 
@@ -70,8 +70,8 @@ poe2db-jewelry/
 │   └── queries.js                 # Database query functions
 ├── routes/                         # URL route definitions
 │   ├── index.js                   # Homepage and general routes
-│   ├── mens.js                    # Men's catalog routes
-│   └── womens.js                  # Women's catalog routes
+│   ├── mens.js                    # Men's catalogue routes
+│   └── womens.js                  # Women's catalogue routes
 ├── views/                          # EJS template files
 │   ├── index.ejs                  # Homepage template
 │   ├── product.ejs                # Product detail template
@@ -84,8 +84,8 @@ poe2db-jewelry/
 │   │   ├── mens.ejs               # Men's homepage
 │   │   ├── clothing.ejs           # Men's clothing
 │   │   └── shoes.ejs              # Men's shoes
-│   ├── womens/                    # Women's section templates
-│   │   ├── womens.ejs             # Women's homepage
+│   ├── women's/                    # Women's section templates
+│   │   ├── women's.ejs             # Women's homepage
 │   │   ├── clothing.ejs           # Women's clothing
 │   │   ├── dresses.ejs            # Women's dresses
 │   │   ├── shoes.ejs              # Women's shoes
@@ -109,13 +109,13 @@ poe2db-jewelry/
 - **Product Retrieval**: Functions to fetch all products, shoes, men's wear, women's wear
 - **Category Filtering**: Queries using SQL `ILIKE` and `WHERE` clauses for category-specific searches
 - **Product Updates**: Dynamic update queries for modifying inventory
-- **Caching System**: 5-minute in-memory cache to minimize database queries
+- **Caching System**: 5-minute in-memory cache to minimise database queries
 
 ### Routing System
 
-- **Base Routes** (`/`): Homepage, product details, shoes catalog, search, admin
-- **Men's Routes** (`/men`): Men's catalog, clothing, shoes
-- **Women's Routes** (`/women`): Women's catalog, clothing, dresses, shoes, tops
+- **Base Routes** (`/`): Homepage, product details, shoes catalogue, search, admin
+- **Men's Routes** (`/men`): Men's catalogue, clothing, shoes
+- **Women's Routes** (`/women`): Women's catalogue, clothing, dresses, shoes, tops
 
 ### View Rendering
 
